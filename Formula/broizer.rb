@@ -1,8 +1,8 @@
 class Broizer < Formula
   desc "Figma-style comments on your running web app for coding agents"
   homepage "https://github.com/licht1stein/broizer"
-  url "https://github.com/licht1stein/broizer/archive/refs/tags/v0.3.2.tar.gz"
-  sha256 "dec24cc9dd391818d01f7f2faa09ac3e4c115c87c818e49a2375766e521da03d"
+  url "https://github.com/licht1stein/broizer/archive/refs/tags/v0.3.3.tar.gz"
+  sha256 "9aa842f2408e59c7f730d0178599f4d4fcadbd195c12222f49bc665592ad909a"
   license "Apache-2.0"
   head "https://github.com/licht1stein/broizer.git", branch: "main"
 
